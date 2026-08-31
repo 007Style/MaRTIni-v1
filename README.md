@@ -1,6 +1,6 @@
 # MaRTIni — v1
 
-**Mobile and Radio Technology Interface**
+**Mobility and Research Testbed Initiative**
 A Java AWT-based simulation framework prototype for wireless mobile network research, developed at WINLab, Rutgers University, circa 1998–1999.
 
 ---
@@ -40,7 +40,7 @@ A Java AWT-based simulation framework prototype for wireless mobile network rese
 
 ## Project Overview
 
-**MaRTIni** (Mobile and Radio Technology Interface) is a simulation front-end and configuration framework for wireless mobile cellular network modelling. Version 1 represents the initial prototype phase of the project, built on top of the Java AWT toolkit and designed to run both as a standalone desktop application and as a browser-embedded Java Applet.
+**MaRTIni** (Mobility and Research Testbed Initiative) is a simulation front-end and configuration framework for wireless mobile cellular network modelling. Version 1 represents the initial prototype phase of the project, built on top of the Java AWT toolkit and designed to run both as a standalone desktop application and as a browser-embedded Java Applet.
 
 The project was developed as part of research activities at **WINLab** (Wireless Information Network Laboratory) at Rutgers University — a premier academic wireless research institution. The codebase served as an early-stage graphical harness intended to drive a larger mobile network simulator, with direct lineage to a prior C-language simulator called **MADRASV3** (from which many of the simulation parameter names are directly inherited).
 
